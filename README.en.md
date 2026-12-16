@@ -122,3 +122,7 @@ The audio files (`.mp3`) included in this repository were generated using Google
 * **Terms of Use:** Released as royalty-free audio. You are free to download, play, and use these files in personal or commercial projects (attribution is optional).
 * **AI Generation Notice:** These tracks are AI-generated, and the publisher claims no copyright over them. They may contain Google's SynthID audio watermark.
 * **Disclaimer:** These audio files are provided "AS IS", without warranty of any kind. The publisher assumes no responsibility or liability for any accidental similarity to existing copyrighted works or any damages arising from the use of these files. Use at your own risk.
+
+* [Seaside Breeze.mp3](https://github.com/YoshiakiKoizumija142397/spec-driven-ai-music/raw/main/Music/Seaside%20Breeze.mp3)
+* [Shinjuku Twilight (Vocal Ver).mp3](https://github.com/YoshiakiKoizumija142397/spec-driven-ai-music/raw/main/Music/Shinjuku%20Twilight%20(Vocal%20Ver).mp3)
+* [Shinjuku Twilight.mp3](https://github.com/YoshiakiKoizumija142397/spec-driven-ai-music/raw/main/Music/Shinjuku%20Twilight.mp3)
